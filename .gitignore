@@ -1,0 +1,6 @@
+node_modules/
+generated_wallets.json
+test_wallets.json
+*.json
+!package.json
+!package-lock.json
